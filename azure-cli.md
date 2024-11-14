@@ -1,4 +1,5 @@
 
+```
 SUBSC=4bxxxxxx-c9e0-40bb-xxxx-07a1axxxxxa
 MYSQL=mysql
 RG_NM=rg-my
@@ -23,3 +24,5 @@ az aks show -n $AKS -g $RG_NM --subscription $SUBSC
 
 # stop aks
 az aks stop -n $AKS -g $RG_NM --subscription $SUBSC
+
+```
